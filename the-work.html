@@ -6,13 +6,13 @@
 <title>Our Work | Allegro Captures</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500;62..125,700;62..125,900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
   --dark: #050E24;
   --navy: #073C8C;
-  --orange: #FF6625;
+  --orange: #FF6625; --orange-light: #FF8A57; --line: #2A3A60;
   --yellow: #FFD551;
   --sky: #A4D3EB;
   --off-white: #F3F5FD;
@@ -43,7 +43,7 @@ footer { background: var(--dark-mid); border-top: 1px solid rgba(243,245,253,0.0
 .footer-center { font-size: 0.68rem; color: rgba(243,245,253,0.28); line-height: 1.7; text-align: center; }
 .footer-links { display: flex; gap: 1.5rem; flex-wrap: wrap; justify-content: flex-end; }
 .footer-links a { font-size: 0.68rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(243,245,253,0.35); text-decoration: none; transition: color 0.2s; }
-.footer-links a:hover { color: var(--yellow); }
+.footer-links a:hover { color: var(--orange-light); }
 
 /* PAGE INTRO */
 .intro {
@@ -52,11 +52,10 @@ footer { background: var(--dark-mid); border-top: 1px solid rgba(243,245,253,0.0
   margin: 0 auto;
 }
 .intro-title {
-  font-family: 'DM Serif Display', serif;
-  font-style: italic;
+  font-family: 'Archivo', sans-serif; text-transform: uppercase;
   font-size: clamp(2.8rem, 5vw, 5rem);
-  font-weight: 400;
-  line-height: 1.05;
+  font-weight: 900;
+  line-height: 0.98;
   letter-spacing: -0.02em;
   margin-bottom: 1rem;
 }
@@ -121,12 +120,11 @@ footer { background: var(--dark-mid); border-top: 1px solid rgba(243,245,253,0.0
 .tile:hover .tile-label { opacity: 1; transform: translateY(0); }
 
 .tile-name {
-  font-family: 'DM Serif Display', serif;
-  font-style: italic;
+  font-family: 'Archivo', sans-serif; text-transform: uppercase;
   font-size: clamp(1.6rem, 3vw, 2.8rem);
-  font-weight: 400;
+  font-weight: 900;
   color: white;
-  line-height: 1.05;
+  line-height: 0.98;
   letter-spacing: -0.01em;
 }
 
@@ -177,6 +175,9 @@ footer { background: var(--dark-mid); border-top: 1px solid rgba(243,245,253,0.0
 @media (max-width: 480px) {
   .tile-grid { grid-template-columns: 1fr; }
 }
+
+/* display em */
+.intro-title em, .intro-title i, .tile-name em, .tile-name i { font-style: normal; }
 </style>
 </head>
 <body>
